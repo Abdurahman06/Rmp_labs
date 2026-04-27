@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Lab4rmp</string>
+
+    <!-- MainActivity -->
+    <string name="main_title">Главный экран</string>
+    <string name="hint_enter_message">Введите сообщение</string>
+    <string name="btn_send_to_second">Отправить на второй экран</string>
+    <string name="btn_open_website">Открыть веб-сайт</string>
+    <string name="result_placeholder">Результат от второго экрана появится здесь</string>
+
+    <!-- SecondActivity -->
+    <string name="second_title">Второй экран</string>
+    <string name="received_placeholder">Полученные данные</string>
+    <string name="hint_enter_response">Введите ответ для возврата</string>
+    <string name="btn_send_back">Отправить результат назад</string>
+</resources>

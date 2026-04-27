@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Lab4rmp" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#6650a4</item>
+        <item name="colorPrimaryDark">#625b71</item>
+        <item name="colorAccent">#7D5260</item>
+    </style>
+</resources>
