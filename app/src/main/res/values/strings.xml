@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lab5rmp</string>
+    <string name="hello_world">Hello World!</string>
+    <string name="btn_go_to_second">Go to Second Activity</string>
+    <string name="btn_increment">Increment</string>
+    <string name="counter_text">Counter: %1$d</string>
+    <string name="received_data">Received Data: %1$s</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="hello_world">Привет Мир!</string>
+    <string name="btn_go_to_second">Перейти ко второй активности</string>
+    <string name="btn_increment">Увеличить</string>
+    <string name="counter_text">Счетчик: %1$d</string>
+    <string name="received_data">Полученные данные: %1$s</string>
+</resources>
